@@ -1,4 +1,4 @@
-#Online Resources and Downloads
+# Online Resources and Downloads
 
 For size and copyright reasons, I can't put absolutely everything into this wiki or my repository; further these resources are updated by 3rd party entities, and not only should those entities be credited, you should have the most up to date information.
 
@@ -24,9 +24,9 @@ https://github.com/pmh099/navigation-spreadsheets/tree/master/Astron
 There is a copy of this pub in the Nav Lab lockers, and also one on the bridge.
 
 [Astron.xlsx](https://github.com/pmh099/navigation-spreadsheets/tree/master/Astron) is a useful calculator spreadsheet that handles the entire procedure.
-Input Time[^1], Hs, body observed, AP Lat and Lon, Height of Eye, temperature, barometric pressure, and index error, and it generates the Intercept and Azimuth.
+Input Time[^2], Hs, body observed, AP Lat and Lon, Height of Eye, temperature, barometric pressure, and index error, and it generates the Intercept and Azimuth.
 These numbers are not acceptable for the project, but super helpful for real life navigation or checking your work for errors.
 There's also a ton of cool toys in the newest version like a sight planner, index to stars, lunar distance calculator, and LAN calculator.
 
-
-[^1]:Time zone, watch error, daylight savings
+[^1]:Useful for ETAs  
+[^2]:Time zone, watch error, daylight savings
